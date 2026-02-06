@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PulseGuard AI</title>
+
+<link rel="stylesheet" href="/static/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <h1>💓 PulseGuard AI</h1>
+  <p>Smart Blood Pressure Risk Analyzer</p>
+</header>
+
+<div class="card">
+
+<h2 class="section-title">🧾 Patient Information</h2>
+
+<div class="grid">
+
+<div class="input-group">
+<label>Age</label>
+<input id="age" placeholder="Ex: 25 or 20-30">
+</div>
+
+<div class="input-group">
+<label>History</label>
+<select id="history"><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="input-group">
+<label>Patient</label>
+<select id="patient"><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="input-group">
+<label>Medication</label>
+<select id="medication"><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="input-group">
+<label>Severity</label>
+<select id="severity">
+<option>Mild</option>
+<option>Moderate</option>
+<option>Severe</option>
+</select>
+</div>
+
+<div class="input-group">
+<label>Breath Shortness</label>
+<select id="breath"><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="input-group">
+<label>Vision Changes</label>
+<select id="vision"><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="input-group">
+<label>Nose Bleeding</label>
+<select id="nose"><option>Yes</option><option>No</option></select>
+</div>
+
+<div class="input-group">
+<label>Diagnosed</label>
+<select id="diagnosed">
+  <option>&lt;1 Year</option>
+  <option>1-5 Years</option>
+  <option>&gt;5 Years</option>
+</select>
+</div>
+
+<div class="input-group">
+<label>Systolic BP</label>
+<input id="sys" placeholder="Ex: 110-120">
+</div>
+
+<div class="input-group">
+<label>Diastolic BP</label>
+<input id="dia" placeholder="Ex: 80-90">
+</div>
+
+<div class="input-group">
+<label>Controlled Diet</label>
+<select id="diet"><option>Yes</option><option>No</option></select>
+</div>
+
+</div>
+
+<button class="analyze-btn" onclick="predict()">
+Analyze Health Risk →
+</button>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

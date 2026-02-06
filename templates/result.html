@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PulseGuard Result</title>
+<link rel="stylesheet" href="/static/result.css">
+</head>
+
+<body>
+
+<div class="result-card">
+
+<h1>💓 Health Risk Result</h1>
+
+<div id="stageBox" class="stage-box"></div>
+
+<p id="suggestion"></p>
+
+<button onclick="goBack()">Analyze Again</button>
+
+</div>
+
+<script>
+const stage = localStorage.getItem("stage");
+const suggestion = localStorage.getItem("suggestion");
+
+stageBox.innerText = "Predicted Stage: " + stage;
+document.getElementById("suggestion").innerText = suggestion;
+
+if(stage.includes("Low"))
+  stageBox.classList.add("low");
+else if(stage.includes("Medium"))
+  stageBox.classList.add("medium");
+else
+  stageBox.classList.add("high");
+
+function goBack(){
+  window.location.href = "/";
+}
+</script>
+
+</body>
+</html>

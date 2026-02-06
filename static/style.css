@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eef5ff, #f9fcff);
+  display: flex;
+  justify-content: center;
+  padding: 30px 10px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #1565c0;
+  margin-bottom: 5px;
+}
+
+header p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Card */
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.section-title {
+  color: #1565c0;
+  margin-bottom: 15px;
+}
+
+/* Grid */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* Inputs */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  font-size: 0.85rem;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d0d7e2;
+  background: #f8fbff;
+  transition: 0.25s;
+}
+
+input:focus, select:focus {
+  border-color: #1565c0;
+  background: white;
+  outline: none;
+  box-shadow: 0 0 6px rgba(21,101,192,0.2);
+}
+
+/* Button */
+
+.analyze-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.analyze-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 15px rgba(21,101,192,0.3);
+}

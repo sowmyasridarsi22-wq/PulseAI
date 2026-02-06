@@ -1,0 +1,74 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #eef5ff, #ffffff);
+  margin: 0;
+  padding: 30px 15px;
+  display: flex;
+  justify-content: center;
+}
+
+/* MAIN RESULT CARD */
+.result-card {
+  background: white;
+  width: 95%;
+  max-width: 900px;   /* ⭐ EXPANDED WIDTH */
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+/* TITLE */
+.result-card h1 {
+  color: #1565c0;
+  margin-bottom: 20px;
+}
+
+/* STAGE BOX */
+.stage-box {
+  padding: 18px;
+  border-radius: 10px;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+/* COLORS */
+.low { background: #4caf50; }
+.medium { background: #ff9800; }
+.high { background:#1565c0; }
+
+/* SUGGESTION TEXT */
+#suggestion {
+  text-align: left;         
+  line-height: 1.7;
+  color: #333;
+  font-size: 0.98rem;
+  margin-bottom: 25px;
+  white-space: pre-line;   
+}
+
+/* BUTTON */
+button {
+  background: #1565c0;
+  color: white;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0d47a1;
+  transform: translateY(-1px);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1; transform: translateY(0);}
+}
